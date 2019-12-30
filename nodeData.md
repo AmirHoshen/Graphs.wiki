@@ -1,12 +1,10 @@
-# this class representing the vertexes of a graph
+# This class representing the vertexes of a graph
+ This interface represents the set of operations applicable on a 
+  node (vertex) in a (directional) weighted graph.
+
+@author Amir Hoshen & Peleg Zoborovsky
 ## methods implementation
 
-
- - This interface represents the set of operations applicable on a 
-  node (vertex) in a (directional) weighted graph.
- 
-@author Amir Hoshen & Peleg Zoborovsky
- 
  ### public int getKey()
 	 - Return the key (id) associated with this node.
 	
