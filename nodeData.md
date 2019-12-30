@@ -4,7 +4,8 @@
 
  - This interface represents the set of operations applicable on a 
   node (vertex) in a (directional) weighted graph.
-  @author Amir Hoshen & Peleg Zoborovsky
+ 
+@author Amir Hoshen & Peleg Zoborovsky
  
  ### public int getKey()
 	 - Return the key (id) associated with this node.
