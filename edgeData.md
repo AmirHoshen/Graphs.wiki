@@ -3,6 +3,8 @@
 
  This interface represents the set of operations applicable on a 
  directional edge(src,dest) in a (directional) weighted graph.
+
+@author Amir Hoshen & Peleg Zoborovsky
 ## Metods implementation
 
 ### public int getSrc()
